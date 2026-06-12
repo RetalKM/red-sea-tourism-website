@@ -17,7 +17,7 @@ The website provides information about the Red Sea region, including tourist att
 * Responsive Design
 
 
-#Technologies Used
+# Technologies Used
 
 * HTML
 * CSS
