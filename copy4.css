@@ -1,0 +1,135 @@
+
+body{
+    /* font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* background-color: #48c5bf; 
+    background-image: url(image.png); */
+
+        background-color: blue;
+        background-image: url(image.png);
+        background-repeat: no-repeat;
+        background-size: cover;/*cover all page*/
+        background-position: center;
+        padding-top: 200px;
+        padding-bottom: 200px;
+
+
+}
+
+section.places {
+    padding: 50px 0;
+    /* background-color: #d5faff; */
+    text-align: center;
+    
+
+}
+
+.places-text {
+    margin-bottom: 50px;
+}
+
+.places-text small {
+    color: #1f1414;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.places-text h2 {
+    font-size: 36px;
+    color: #333;
+}
+
+/* Card styles */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 110px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.2s;
+    max-width: 300px;
+    border: 1px solid #ddd;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.zoom-img {
+    overflow: hidden;
+    border-bottom: 1px solid #ddd;
+}
+
+.img-card img {
+    width: 100%;
+    display: block;
+    transition: transform 0.3s;
+}
+
+.card:hover .img-card img {
+    transform: scale(1.1);
+}
+
+.text {
+    padding: 20px;
+    text-align: left;
+}
+
+.text .rating {
+    color: #ffd700;
+    font-size: 16px;
+}
+
+.text h2 {
+    font-size: 18px;
+    color: #333;
+    margin: 10px 0;
+}
+
+.text .cost {
+    font-size: 16px;
+    color: #1abc9c;
+    margin-bottom: 10px;
+}
+
+.card-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #666;
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.card-box p {
+    margin: 0;
+}
+
+.card-box .time::before,
+.card-box .location::before {
+    background-color: #ffd700;
+    border-radius: 50%;
+    padding: 2px;
+    margin-right: 5px;
+}
+
+.card-box .time {
+    display: flex;
+    align-items: center;
+}
+
+.card-box .location {
+    display: flex;
+    align-items: center;
+}

@@ -1,0 +1,64 @@
+ 
+	
+ 
+	h2 span,
+	h3 span,
+	h4 span,
+	h5 span,
+	h6 span {
+		color:#bbb22e;
+	}
+	#top_line {
+		background: #0072ce url(../img/pattern_3.png) repeat;
+	}
+	
+	#tickets.table tr.total_row {
+		color: #0072ce;
+	}
+	
+	#tickets.table td input#total {
+		color: #0072ce;
+	}
+	
+	.indent_title_in i {
+		color: #0072ce;
+	}
+	
+	.bloglist ul li a:hover,
+	.bloglist h4 a:hover {
+		color: #0072ce;
+	}
+	.owl-theme .owl-dots .owl-dot.active span,
+	.owl-theme .owl-dots .owl-dot:hover span {
+		background: #0072ce;
+	}
+	.pagination > li > a:hover,
+	.pagination > li > span:hover {
+		background-color: #0072ce !important;
+		border-color: #0072ce !important;
+		color: #ffffff !important;
+	}
+	.list_tours ul li a .price_list {
+	color: #bbb22e;
+	}
+	.list_tours ul li a .price_list:hover {
+		color: #bbb22e;
+	}
+	.short_info strong {
+		background-color: #bbb22e;
+	}
+	.price_grid {
+		background-color: #0072ce;
+	}
+	.banner {
+		background: #0072ce url(../img/pattern_3.png) repeat;
+	}
+	.panel-title a .indicator {
+		color: #0072ce;
+	}
+	.box_style_2 h3{
+		background-color:#0072ce;
+	}
+	.box_style_2 h3 span{
+	color: #FF9;
+}
